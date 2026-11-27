@@ -2,6 +2,15 @@
 
 What is Data Science Lab · Changwon National University
 
-Industrial AI · Representation Learning · Explainable AI · Efficient & Edge AI · Spatiotemporal & Multimodal AI
+## Research
+
+- Industrial AI
+- Representation & Self-Supervised Learning
+- Explainable AI & Decision Support
+- Efficient & Edge AI
+- Spatiotemporal & Multimodal AI
+- Domain-Specific Foundation Models
+
+## Links
 
 [Website](https://wdslab.github.io/) · [Google Sites](https://sites.google.com/view/WDSLAB)
